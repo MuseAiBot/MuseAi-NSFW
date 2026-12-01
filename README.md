@@ -1,3 +1,13 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-NSFW&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-NSFW banner" />
+# MuseAi-NSFW
+> AFI / DATA — a plain static HTML age-gated archive with project notes, sources, and support pages. No build step.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+---
+
 # AFI / DATA — static archive
 
 Upload the contents of this folder to GitHub Pages or Cloudflare Pages. The site is intentionally plain static HTML: no build command, no clean/pretty URL rewrites, and no hosted Manus URL.
