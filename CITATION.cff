@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-NSFW
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "AFI / DATA — a plain static HTML age-gated archive with project notes, sources, and support pages. No build step."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-NSFW"
+url: "https://museaibot.github.io/MuseAi-NSFW/"
+license: MIT
+keywords:
+  - nsfw
+  - muse-ai
+  - museaibot
