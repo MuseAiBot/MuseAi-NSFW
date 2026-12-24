@@ -1,7 +1,7 @@
 <div align="center">
 
 # MuseAi-NSFW
-![Neutral dark archive banner with locked folder motif](assets/hero.svg)
+
 
 > AFI / DATA — a plain static HTML age-gated archive with project notes, sources, and support pages. No build step.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
